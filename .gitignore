@@ -1,0 +1,9 @@
+# JANGAN PERNAH commit private key, public key, atau kredensial apa pun.
+.claim-private-key
+.bot-private-key
+*-private-key
+*-public-key
+.env
+__pycache__/
+*.pyc
+venv/

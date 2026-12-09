@@ -1,0 +1,3 @@
+# SDK Python resmi Polyester (stabil terbaru terverifikasi di PyPI, 5 Des 2026).
+# Pre-1.0: pin versi eksak. Butuh Python 3.11+.
+polyester-sdk==0.34.0
